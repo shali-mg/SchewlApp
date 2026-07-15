@@ -10,6 +10,6 @@ class MyCoursesScreen extends StatefulWidget {
 class _MyCoursesScreenState extends State<MyCoursesScreen> {
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return const Text("My Courses");
   }
 }
